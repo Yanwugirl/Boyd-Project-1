@@ -2,6 +2,8 @@
 
 A two-person networked game poem by Jiaming and Sam. The complete local build moves through an interpreted conversation, cooperative recovery of the original signal, and a final conversation where the participants' own words arrive unchanged.
 
+- **Demo video (59 s):** [media/Project1_Between_Us.mp4](media/Project1_Between_Us.mp4)
+
 ## Start
 
 On Windows, extract the package to a new folder and close any previous server using port 3000. Double-click **START_PROJECT1.cmd** with Node.js 24 installed. The first run installs the pinned dependencies. Keep the command window open. Alternatively run `npm ci` followed by `npm start`.
