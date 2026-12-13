@@ -4,6 +4,10 @@ A two-person networked game poem by Jiaming and Sam. The complete local build mo
 
 - **Demo video (59 s):** [media/Project1_Between_Us.mp4](media/Project1_Between_Us.mp4)
 
+## Video note
+
+Between Us is a two-person networked game poem made with Sam. Two players join one room from their own devices. In Act I, a small local AI model quietly rewrites what each person says. In Act II, they discover the real messages and guide each other with hand-tracked lights to recover them. In Act III, their own words finally arrive unchanged. I used p5.js, Node.js with Express and Socket.io, ml5.js handPose for hand input, and Ollama for the local model. Next, I would make Act II clearer for first-time players and test it with more pairs on different networks.
+
 ## What we did
 
 Between Us is a joint project by Jiaming Xu and Sam. We developed the idea and the proposal together and discussed every act along the way. I did most of the development: this tested version adds hand input, a new Act II (the Filter Room), HTTPS for camera access, fixes to Act III and a same-language rewrite in Act I.
