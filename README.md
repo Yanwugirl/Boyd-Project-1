@@ -93,6 +93,7 @@ npm test
 | `docs/Project1-Proposal-revised.docx` | Our revised project proposal |
 | `docs/blogs/CT1_Week05.pdf` – `CT1_Week07.pdf` | My Creative Technologies 1 blog posts written during Project 1 |
 | `media/Project1_Between_Us.mp4` | 59-second demo video of all three acts |
+| `media/video_note.txt` | The ~100-word note that goes with the video |
 
 ## Use of AI
 
